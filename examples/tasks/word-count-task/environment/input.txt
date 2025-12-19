@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog.
+This is a sample text file for word counting.
+It contains multiple lines and various words.
+The task is to count all words in this file.
