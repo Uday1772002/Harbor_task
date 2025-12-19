@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "age": 28,
+    "country": "USA",
+    "active": true,
+    "balance": 1250.5
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "age": 22,
+    "country": "UK",
+    "active": true,
+    "balance": 1500.0
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "age": 35,
+    "country": "Canada",
+    "active": true,
+    "balance": 5500.75
+  },
+  {
+    "id": 4,
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "age": 30,
+    "country": "USA",
+    "active": false,
+    "balance": 3000.0
+  },
+  {
+    "id": 5,
+    "name": "Eve Adams",
+    "email": "eve@example.com",
+    "age": 26,
+    "country": "Australia",
+    "active": true,
+    "balance": 800.0
+  },
+  {
+    "id": 6,
+    "name": "Frank Miller",
+    "email": "frank@example.com",
+    "age": 40,
+    "country": "USA",
+    "active": true,
+    "balance": 2100.25
+  }
+]
