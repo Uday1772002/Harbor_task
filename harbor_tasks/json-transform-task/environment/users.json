@@ -6,7 +6,7 @@
     "age": 28,
     "country": "USA",
     "active": true,
-    "balance": 1250.50
+    "balance": 1250.5
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "age": 22,
     "country": "UK",
     "active": true,
-    "balance": 1500.00
+    "balance": 1500.0
   },
   {
     "id": 3,
@@ -33,7 +33,7 @@
     "age": 30,
     "country": "USA",
     "active": false,
-    "balance": 3000.00
+    "balance": 3000.0
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "age": 26,
     "country": "Australia",
     "active": true,
-    "balance": 800.00
+    "balance": 800.0
   },
   {
     "id": 6,

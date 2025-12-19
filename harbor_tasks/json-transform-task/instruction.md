@@ -56,7 +56,7 @@ The output file `/app/output.json` should be a valid JSON array:
     "user_id": 1,
     "full_name": "Alice Johnson",
     "email": "alice@example.com",
-    "account_balance": 1250.50
+    "account_balance": 1250.5
   }
 ]
 ```
